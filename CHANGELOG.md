@@ -3,6 +3,10 @@
 * Versions are sorted by semver (newest to oldest)
 ```
 
+## `4.1.0`
+
+- Technical release
+
 ## `4.0.0`
 
 - Technical release
